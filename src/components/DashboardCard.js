@@ -1,0 +1,25 @@
+import React from "react";
+
+function DashboardCard({
+    title,
+    value,
+    type
+}) {
+
+    return (
+
+        <div className={`dashboard-card ${type}`}>
+
+            <h3>
+                {title}
+            </h3>
+
+            <h1>
+                {value}
+            </h1>
+
+        </div>
+    );
+}
+
+export default DashboardCard;
